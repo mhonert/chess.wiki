@@ -1,4 +1,3 @@
-# Windows 7
 The Windows archive on the [releases](https://github.com/mhonert/chess/releases/latest) page comes bundled with the **WAVM** WebAssembly runtime.
 It provides the best performance, but unfortunately does not support Windows 7.
 
